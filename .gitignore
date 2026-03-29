@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+Thumbs.db
+.DS_Store
+*.bak
+
+# Fusion 360 / CAD
+*.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
